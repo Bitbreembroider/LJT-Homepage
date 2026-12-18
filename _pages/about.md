@@ -38,13 +38,16 @@ PhD supervisor: Professor Junxian He (HKUST NLP Group), who previously advised m
 
 See the [publications page]({{ site.baseurl }}/publications/) for more details.
 
-## Research Interests and Skills
+## Research Interests
 
-- Natural Language Processing
-- Machine Learning
 - LLM Reasoning and Reinforcement Learning
 - Hallucination in Vision-Language Models (VLM)
 - LLM Truthfulness and Interpretability
+
+## Skills
+
+- Natural Language Processing
+- Machine Learning
 
 ## Awards
 
