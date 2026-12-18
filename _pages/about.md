@@ -7,6 +7,11 @@ redirect_from:
   - /about.html
 ---
 
+## Personal Details
+
+- **Name:** Junteng Liu
+- **Position:** First-year PhD candidate, HKUST NLP Group
+
 I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning. My research interests include LLM Reasoning and Reinforcement Learning, Hallucination in Vision-Language Models (VLM), and LLM Truthfulness and Interpretability.
 
 ## Academic Background
@@ -45,7 +50,7 @@ See the [publications page](/publications/) for more details.
 
 - Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
-## Contact
+## Contact Information
 
 - Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - GitHub: [Vicent0205](https://github.com/Vicent0205)
